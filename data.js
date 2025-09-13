@@ -1,6 +1,6 @@
 // Leaderboard data
 let leaderboardData = [
-    { name: "Alex", time: 187, avatar: "rocket", avatarType: "icon" },
+    { name: "sara", time: 187, avatar: "rocket", avatarType: "icon" },
     { name: "Sam", time: 203, avatar: "gamepad", avatarType: "icon" },
     { name: "Jordan", time: 218, avatar: "cat", avatarType: "icon" },
     { name: "Taylor", time: 234, avatar: "dog", avatarType: "icon" },
